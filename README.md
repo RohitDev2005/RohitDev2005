@@ -11,46 +11,26 @@ I'm focused on Data Engineering and enjoy building end-to-end data pipelines, wo
 
 ## 👨‍💻 About Me
 
-- 🎓 Pursuing B.E. in Computer Engineering (2023–2027).
 - 💻 Interested in Data Engineering, Data Warehousing and Big Data.
 - 🔨 Building end-to-end projects involving batch processing, streaming and cloud-based data pipelines.
 - 📚 Continuously learning and strengthening my technical skills through practical implementation.
-- 🎯 Looking for opportunities as a Data Engineer Trainee or Junior Data Engineer.
+- 🎯 Looking for opportunities in Data Domain.
 
 ---
 
+
 ## 🛠️ Technologies & Tools
 
-**Programming & Query Languages**
+**Programming & Query Languages** : C++ • Python • SQL
 
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+**Data Engineering & Big Data** : Apache Spark • PySpark • Databricks • Apache Kafka
 
-**Data Engineering & Big Data**
+**Cloud & Databases** : AWS • PostgreSQL • Microsoft SQL Server
 
-![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
-![PySpark](https://img.shields.io/badge/PySpark-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black)
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+**Data Transformation & Orchestration** : dbt • Apache Airflow
 
-**Cloud & Databases**
+**Data Analysis & Visualization** : Pandas • NumPy • Power BI • Excel
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Microsoft SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-
-**Data Transformation & Orchestration**
-
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
-![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
-
-**Data Analysis & Visualization**
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
 ---
 
@@ -90,15 +70,8 @@ Built a SQL-based data warehouse using Medallion Architecture, covering data ing
 
 ## 📫 Profiles
 
-- **LeetCode:** [My LeetCode Profile](https://leetcode.com/u/Rohit_Devshatwar/)
-- **GeeksforGeeks:** [My GeeksforGeeks Profile](https://www.geeksforgeeks.org/profile/devshatwxqs5?tab=activity)
----
-
-## 📫 Connect With Me
-
 - **GitHub:** [RohitDev2005](https://github.com/RohitDev2005)
 - **Email:** [devshatwarrohit@gmail.com](mailto:devshatwarrohit@gmail.com)
 - **LinkedIn:** [Rohit Devshatwar](https://www.linkedin.com/in/rohit-devshatwar05/)
----
-
-⭐ Always learning, building and exploring the world of Data Engineering.
+- **LeetCode:** [My LeetCode Profile](https://leetcode.com/u/Rohit_Devshatwar/)
+- **GeeksforGeeks:** [My GeeksforGeeks Profile](https://www.geeksforgeeks.org/profile/devshatwxqs5?tab=activity)
